@@ -1,0 +1,17 @@
+{
+  "name": "SOVA Fashion Store",
+  "short_name": "SOVA",
+  "description": "Mobile app for SOVA women clothing product listing, pricing, billing, and orders.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffaf6",
+  "theme_color": "#ff4b55",
+  "icons": [
+    {
+      "src": "assets/sova-logo.jpeg",
+      "sizes": "500x500",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

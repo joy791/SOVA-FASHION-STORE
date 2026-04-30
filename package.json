@@ -1,0 +1,12 @@
+{
+  "name": "sova-fashion-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile app and local backend for SOVA Fashion Store.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}

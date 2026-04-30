@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="SOVA online fashion store for women's clothing, sarees, kurtis, dresses and custom orders.">
+    <meta name="theme-color" content="#ff4b55">
+    <title>SOVA | Fashion Store</title>
+    <link rel="manifest" href="manifest.webmanifest?v=10">
+    <link rel="stylesheet" href="styles.css?v=10">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#/">
+        <img src="assets/sova-logo.jpeg" alt="SOVA logo">
+        <span>SOVA</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#/">Home</a>
+        <a href="#/shop">Shop</a>
+        <a href="#/track">Track Order</a>
+        <a href="#/about">About</a>
+        <a href="#/contact">Contact</a>
+        <a href="#/admin">Admin</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="langBtn" aria-label="Change language">BN</button>
+        <a class="icon-btn cart-link" href="#/cart" aria-label="Cart">Cart <b id="cartCount">0</b></a>
+      </div>
+    </header>
+
+    <main id="app" class="app"></main>
+
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#/">Home</a>
+      <a href="#/shop">Shop</a>
+      <a href="#/cart">Cart</a>
+      <a href="#/track">Track</a>
+      <a href="#/admin">Admin</a>
+    </nav>
+
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="app.js?v=10"></script>
+  </body>
+</html>
